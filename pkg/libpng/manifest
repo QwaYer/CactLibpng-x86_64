@@ -1,0 +1,4 @@
+name: libpng
+version: 1.6.59
+arch: x86_64
+description: PNG reference library for CactOS

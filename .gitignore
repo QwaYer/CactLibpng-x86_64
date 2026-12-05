@@ -155,3 +155,9 @@ pngprefix.h
 /pngunknown
 /pngvalid
 /timepng
+
+# CactOS port: the Meson build tree, the assembled package payload and the local
+# .cpkg repository it produces (see meson.build / UPSTREAM.md).
+/build-meson/
+/repo/
+/pkg/*/payload/
